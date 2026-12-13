@@ -1,0 +1,16 @@
+m -2 trial residual and penalized bound PASS
+m 0 below 1/20 PASS
+m 1 below 1/20 PASS
+m -1 below 1/20 PASS
+m -3 below 1/20 PASS
+REJECT far modes
+REJECT truncation
+REJECT projector
+REJECT vector
+REJECT value
+REJECT value
+REJECT boundary
+REJECT renormalization
+0.25187116487 < cutoff coefficient < 0.25187116488
+0.01405076769 < budget prefactor < 0.01405076770
+PASS monomial Schur bounds, pupil residual, sharp constants, 8 controls

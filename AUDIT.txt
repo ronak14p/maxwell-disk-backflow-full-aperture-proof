@@ -1,0 +1,2 @@
+verify.py all executed true divisions and powers exact, receipts matched
+crosscheck.py all executed true divisions and powers exact, receipts matched

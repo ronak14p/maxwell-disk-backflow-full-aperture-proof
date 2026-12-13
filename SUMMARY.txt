@@ -1,0 +1,27 @@
+Sharp Maxwell disk backflow at full aperture
+Ronak Patel · Avon Labs
+Open preprint · v1.0.0 · December 13, 2026
+
+Question
+For arbitrary forward, monochromatic vacuum plane-wave spectra of both helicities, what is the largest negative signed axial power through a disk of radius one half wavelength relative to total axial power?
+
+Finding
+0.06098969681581735929600549 < b < 0.06098969681581735929600550.
+Only m = −2 wins, with one simple radial mode per helicity. The parent paper at NA 0.8 (10.5281/zenodo.25143776) instead has m = −3 there. Together these imply at least one aperture-induced tie. No claim about its location or uniqueness is made.
+
+At full aperture the optimum has absolutely integrable axial flux but infinite integrated squared electric field. It is a supremum over finite-intensity pupils. For d = sqrt(1 − NA²) the loss is asymptotic to b c d. For a dimensionless plane-intensity budget R, the loss is asymptotic to b c exp(H/c − 1) exp(−R/c). Here c is the squared grazing amplitude of the normalized radial eigenfunction and H is its renormalized intensity integral.
+
+4.12973302090 < c < 4.12973302092
+−7.789670387 < H < −7.789670386
+0.25187116487 < b c < 0.25187116488
+0.01405076769 < b c exp(H/c − 1) < 0.01405076770
+
+At equal large cost a hard-aperture optimum loses e times as much as the best budget-constrained pupil, asymptotically. The rescaled taper s/(1+s) is forced at leading order.
+
+Verification
+The two exact standard-library programs independently certify the finite inequalities using a common integer pupil. Both reject eight negative cases under optimization. The first uses Bessel-feature Gram inertia. The other uses expanded monomial kernels and conservative Schur bounds. Standard analytic arguments in the seven-page manuscript connect the finite certificate to the continuum theorem. This is computer-assisted mathematics with a written proof, without mechanization of the analytic reasoning.
+
+Search and review
+The library survey and bounded arXiv, Crossref and OpenAlex searches found no duplicate. Priority remains provisional.
+
+AI tools assisted with research, programming and writing. A separate AI system independently reviewed the work. This preprint has not undergone journal peer review.

@@ -1,0 +1,318 @@
+[
+  {
+    "url": "https://export.arxiv.org/api/query?max_results=15&search_query=all%3Aoptical%20AND%20all%3Abackflow",
+    "ids": [
+      "http://arxiv.org/abs/1811.09163v1",
+      "http://arxiv.org/abs/2606.15804v1",
+      "http://arxiv.org/abs/2112.14907v1",
+      "http://arxiv.org/abs/2204.08685v1",
+      "http://arxiv.org/abs/2206.05242v3",
+      "http://arxiv.org/abs/2309.02245v2",
+      "http://arxiv.org/abs/2611.30213v1",
+      "http://arxiv.org/abs/2501.09952v1",
+      "http://arxiv.org/abs/2304.13124v1",
+      "http://arxiv.org/abs/1805.11794v1",
+      "http://arxiv.org/abs/2606.15800v1",
+      "http://arxiv.org/abs/2505.10240v1",
+      "http://arxiv.org/abs/1809.01922v4",
+      "http://arxiv.org/abs/1411.6959v2",
+      "http://arxiv.org/abs/2407.03046v3"
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/api/query?max_results=15&search_query=all%3APoynting%20AND%20all%3Abackflow%20AND%20all%3Anumerical%20AND%20all%3Aaperture",
+    "ids": []
+  },
+  {
+    "url": "https://export.arxiv.org/api/query?max_results=15&search_query=all%3Amaximum%20AND%20all%3Aoptical%20AND%20all%3Abackflow%20AND%20all%3Adisk",
+    "ids": []
+  },
+  {
+    "url": "https://export.arxiv.org/api/query?max_results=15&search_query=all%3Amaximizing%20AND%20all%3Aelectric%20AND%20all%3Afield%20AND%20all%3Afocal%20AND%20all%3Aregion",
+    "ids": []
+  },
+  {
+    "url": "https://export.arxiv.org/api/query?max_results=15&search_query=all%3Abackward%20AND%20all%3Aenergy%20AND%20all%3Aflow%20AND%20all%3Atight%20AND%20all%3Afocusing",
+    "ids": []
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=optical%20backflow",
+    "ids": [
+      "10.1364/optica.371494",
+      "10.1109/icton.2018.8473741",
+      "10.1103/qpvp-djxn",
+      "10.18287/coj1672",
+      "10.1007/springerreference_6413",
+      "10.3403/02744211",
+      "10.3403/30415619",
+      "10.3403/02744211u",
+      "10.3403/30137664u",
+      "10.12794/metadc103346",
+      "10.1364/prj.561198",
+      "10.32388/9k6ukx",
+      "10.1021/acsenergylett.1c01019.s001",
+      "10.3403/30137664",
+      "10.1088/1555-6611/aae02f"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=maximum%20optical%20backflow%20disk",
+    "ids": [
+      "10.1109/intmag.2006.375882",
+      "10.3403/00239742",
+      "10.3403/00239742u",
+      "10.1007/springerreference_20373",
+      "10.1109/tmag.2006.878622",
+      "10.1007/springerreference_20579",
+      "10.1007/springerreference_20374",
+      "10.1115/1.4063695",
+      "10.1364/optica.371494",
+      "10.1109/icton.2018.8473741",
+      "10.1103/qpvp-djxn",
+      "10.18287/coj1672",
+      "10.1117/12.933386",
+      "10.1051/jphys:01985004606093300",
+      "10.3403/02524125"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=Poynting%20backflow%20numerical%20aperture",
+    "ids": [
+      "10.1007/springerreference_20022",
+      "10.1007/springerreference_17415",
+      "10.1007/springerreference_20023",
+      "10.1007/springerreference_18622",
+      "10.1021/acs.nanolett.8b01570.s001",
+      "10.1021/acsphotonics.5c02559.s001",
+      "10.2514/6.1994-3140",
+      "10.1021/acs.nanolett.8b00368.s001",
+      "10.1109/usnc-ursi52151.2023.10238139",
+      "10.3403/02563592u",
+      "10.1021/acsphotonics.2c02029.s001",
+      "10.1117/3.798239.ch35",
+      "10.3403/02563592",
+      "10.1063/1.1655848",
+      "10.1109/map.2024.3457310"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=maximizing%20electric%20field%20focal%20region",
+    "ids": [
+      "10.1109/iscit.2012.6380977",
+      "10.1049/piee.1969.0137",
+      "10.1109/tie.2026.3675185/mm1",
+      "10.1021/acsaelm.3c00609.s001",
+      "10.1364/ao.14.000336",
+      "10.1109/aps.1986.1149716",
+      "10.1016/j.optcom.2005.10.082",
+      "10.1039/d6ta00623j/v1/review3",
+      "10.1039/d6ta00623j/v2/review2",
+      "10.1039/d6ta00623j/v1/review2",
+      "10.1039/d6ta00623j/v1/review1",
+      "10.1039/d6ta00623j/v2/review1",
+      "10.1109/aero.2013.6497150",
+      "10.47176/ijpr.20.1.39821",
+      "10.1016/0041-624x(74)90107-3"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=backward%20energy%20flow%20tight%20focusing",
+    "ids": [
+      "10.37190/oa240311",
+      "10.1016/j.optcom.2018.09.028",
+      "10.1007/s11708-011-0165-7",
+      "10.3998/mpub.11373292.cmp.77",
+      "10.3390/photonics10070743",
+      "10.2118/132845-ms",
+      "10.3998/mpub.11373292.cmp.311",
+      "10.2139/ssrn.5365003",
+      "10.1021/acs.iecr.4c03426.s001",
+      "10.2523/132845-ms",
+      "10.1021/acs.energyfuels.0c03451",
+      "10.3390/photonics11100913",
+      "10.1016/j.gete.2023.100476",
+      "10.1016/j.energy.2017.05.072",
+      "10.1007/978-3-663-14242-3_14"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=optical%20backflow%20grazing%20incidence%20optimum%20energy%20constraint",
+    "ids": [
+      "10.1520/stp23134s",
+      "10.1520/stp18754s",
+      "10.1117/12.964351",
+      "10.1364/josaa.2.001057",
+      "10.1016/b978-0-12-703550-5.50017-0",
+      "10.1117/12.942170",
+      "10.1364/oam.1987.wp3",
+      "10.1364/oam.1989.thp2",
+      "10.1117/12.942159",
+      "10.1364/oft.1985.thbb1",
+      "10.1117/12.7977159",
+      "10.18287/coj1672",
+      "10.1109/icton.2018.8473741",
+      "10.1117/12.943789",
+      "10.1364/oam.1991.tur1"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=15&select=title,DOI&query.bibliographic=maximum%20integrated%20negative%20Poynting%20flux%20backflow",
+    "ids": [
+      "10.1002/essoar.10509667.1",
+      "10.2172/839767",
+      "10.1111/j.1365-2966.2009.15877.x",
+      "10.1029/2011ja016566",
+      "10.1029/2011gl048302",
+      "10.1063/1.2141855",
+      "10.1029/2021gl097329",
+      "10.1063/1.4937216",
+      "10.1063/1.2207889",
+      "10.1002/essoar.10507670.1",
+      "10.1063/1.2348028",
+      "10.1002/essoar.10510229.1",
+      "10.1142/9789812777959_0022",
+      "10.1088/2040-8986/aeacf7/v2/review1",
+      "10.22541/essoar.177099416.62473741/v1"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=optical%20backflow",
+    "ids": [
+      "https://doi.org/10.1364/optica.371494",
+      "https://doi.org/10.1364/prj.561198",
+      "https://doi.org/10.1103/qpvp-djxn",
+      "https://doi.org/10.1364/ol.452683",
+      "https://doi.org/10.3389/fphy.2026.2015542",
+      "https://doi.org/10.1103/physrevlett.88.088301",
+      "https://doi.org/10.1088/1555-6611/aae02f",
+      "https://doi.org/10.1088/1751-8113/43/41/415302",
+      "https://doi.org/10.1117/12.231057",
+      "https://doi.org/10.1364/ol.540915",
+      "https://doi.org/10.1080/02678292.2014.934307",
+      "https://doi.org/10.1109/icton.2018.8473741",
+      "https://doi.org/10.18287/2412-6179-2018-42-3-392-400",
+      "https://doi.org/10.1038/s41377-018-0112-z",
+      "https://doi.org/10.1016/j.optcom.2022.128779"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=Poynting%20backflow%20numerical%20aperture",
+    "ids": [
+      "https://doi.org/10.1016/j.optcom.2019.05.057",
+      "https://doi.org/10.1088/1555-6611/aae02f",
+      "https://doi.org/10.18287/2412-6179-2019-43-2-193-199",
+      "https://doi.org/10.1364/josab.522393",
+      "https://doi.org/10.1364/ol.578494",
+      "https://doi.org/10.1364/josab.413581",
+      "https://doi.org/10.1109/icton.2018.8473741",
+      "https://doi.org/10.1103/physrevlett.133.073802",
+      "https://doi.org/10.3390/photonics11121129",
+      "https://doi.org/10.1103/physreva.107.033502",
+      "https://doi.org/10.18287/2412-6179-co-763",
+      "https://doi.org/10.1038/s41377-018-0112-z",
+      "https://doi.org/10.1364/ol.452683",
+      "https://doi.org/10.3389/fphy.2026.2015542",
+      "https://doi.org/10.3390/photonics10070820"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=maximum%20optical%20backflow%20disk",
+    "ids": [
+      "https://doi.org/10.1088/1555-6611/aae02f",
+      "https://doi.org/10.18287/2412-6179-2018-42-3-392-400",
+      "https://doi.org/10.1126/science.aad0201",
+      "https://doi.org/10.3847/2041-8213/ab48f5",
+      "https://doi.org/10.1103/physreva.102.023334",
+      "https://doi.org/10.3390/cryst11040430",
+      "https://doi.org/10.1103/physreva.107.033502",
+      "https://doi.org/10.1364/ol.540905",
+      "https://doi.org/10.1103/v49b-zz68",
+      "https://doi.org/10.48550/arxiv.1901.06756",
+      "https://doi.org/10.3390/photonics10070820",
+      "https://doi.org/10.3390/mi10090584",
+      "https://doi.org/10.1146/annurev-astro-081817-051905",
+      "https://doi.org/10.1021/acsphotonics.3c00457",
+      "https://doi.org/10.1038/s41377-019-0163-9"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=maximizing%20electric%20field%20focal%20region",
+    "ids": [
+      "https://doi.org/10.1364/oe.16.003397",
+      "https://doi.org/10.1088/1741-2552/abca15",
+      "https://doi.org/10.1364/josaa.30.000128",
+      "https://doi.org/10.48550/arxiv.0811.2098",
+      "https://doi.org/10.1103/physreva.79.013825",
+      "https://doi.org/10.1038/s41380-021-01380-y",
+      "https://doi.org/10.1088/1741-2552/aac967",
+      "https://doi.org/10.3390/ph14121333",
+      "https://doi.org/10.1103/physrevlett.100.123904",
+      "https://doi.org/10.1029/2007rs003775",
+      "https://doi.org/10.1016/j.brs.2025.05.136",
+      null,
+      "https://doi.org/10.1038/s41467-019-10581-7",
+      "https://doi.org/10.1162/imag_a_00106",
+      "https://doi.org/10.1021/acsaelm.3c00609"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=backward%20energy%20flow%20tight%20focusing",
+    "ids": [
+      "https://doi.org/10.18287/2412-6179-co-744",
+      "https://doi.org/10.3390/photonics10070820",
+      "https://doi.org/10.1109/piers-spring46901.2019.9017616",
+      "https://doi.org/10.1007/s10441-007-9019-4",
+      "https://doi.org/10.1088/2040-8978/13/5/053001",
+      "https://doi.org/10.18287/2412-6179-2019-43-2-174-183",
+      "https://doi.org/10.2118/155640-pa",
+      "https://doi.org/10.3390/app14146305",
+      "https://doi.org/10.1353/ajm.0.0107",
+      "https://doi.org/10.1016/j.fuel.2018.12.009",
+      "https://doi.org/10.3390/en12112184",
+      "https://doi.org/10.18287/2412-6179-co-742",
+      "https://doi.org/10.1103/physrevb.81.165425",
+      null,
+      "https://doi.org/10.18287/coj1717"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=optical%20backflow%20grazing%20incidence%20optimum%20energy%20constraint",
+    "ids": [
+      "https://doi.org/10.2139/ssrn.6469208",
+      "https://doi.org/10.7907/k408-j123",
+      "https://doi.org/10.1021/acsami.5c23619",
+      "https://doi.org/10.1007/s00348-024-03946-2",
+      "https://doi.org/10.2172/7123903",
+      "https://doi.org/10.21203/rs.3.rs-4973740/v1",
+      "https://doi.org/10.1002/adom.72009",
+      "https://doi.org/10.1007/s40820-024-01417-1",
+      "https://doi.org/10.1002/agt2.70170",
+      "https://doi.org/10.23860/diss-3226",
+      "https://doi.org/10.15168/11572_471810",
+      null,
+      null,
+      "https://doi.org/10.1021/acs.chemrev.3c00214",
+      "https://doi.org/10.70675/257d0cffz579fz451czba88z8f8c76670a7c"
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=15&select=title,doi&search=maximum%20integrated%20negative%20Poynting%20flux%20backflow",
+    "ids": [
+      "https://doi.org/10.1364/josab.522393",
+      "https://doi.org/10.1088/2040-8986/aeacf7",
+      "https://doi.org/10.3390/photonics12010081",
+      "https://doi.org/10.1086/500385",
+      "https://doi.org/10.3390/photonics9090662",
+      "https://doi.org/10.1051/0004-6361:20042520",
+      "https://doi.org/10.1086/533492",
+      "https://doi.org/10.3847/1538-4357/ac961d",
+      "https://doi.org/10.1088/1402-4896/aebf0a",
+      "https://doi.org/10.1093/mnras/stt2176",
+      "https://doi.org/10.1364/josaa.578331",
+      "https://doi.org/10.1093/mnras/staa2934",
+      "https://doi.org/10.1038/s41598-021-87456-9",
+      "https://doi.org/10.1007/978-3-031-64683-6_1",
+      "https://doi.org/10.1093/mnras/stag1243"
+    ]
+  }
+]

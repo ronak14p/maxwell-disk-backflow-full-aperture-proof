@@ -1,0 +1,17 @@
+m -3 above 1/20 0
+m -2 above 1/20 1
+m -1 above 1/20 0
+m 0 above 1/20 0
+m 1 above 1/20 0
+REJECT angular
+REJECT tail
+REJECT winner
+REJECT residual
+REJECT optimum
+REJECT optimum
+REJECT trace
+REJECT finite part
+0.06098969681581735929600549 < b < 0.06098969681581735929600550
+4.12973302090 < c < 4.12973302092
+-7.789670387 < H < -7.789670386
+PASS feature inertia, pupil residual, trace, finite part, sharp constants, 8 controls
